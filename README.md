@@ -28,7 +28,7 @@ Each month is also published as a report with a map and tables at [currentweathe
 
 - Hourly ERA5 data on single levels for one ERA5 point per city, the same 473 cities and points as the [climate comfort ranking](https://currentweather.org/comfort-ranking). Days are counted in UTC, as in the normals.
 - The normals and the 1991–2020 records are from the ERA5 monthly indices of the Copernicus Climate Atlas, for the same point.
-- Comfort uses hourly temperature, humidity, wind and rain. Clouds, fog, thunder, UV and air quality are not counted.
+- Comfort uses hourly temperature, humidity, wind and rain. An hour counts as rainy from 0.5 mm. Clouds, fog, thunder, UV and air quality are not counted.
 
 ## Limits
 
@@ -43,6 +43,7 @@ Each month is also published as a report with a map and tables at [currentweathe
 
 ## Changes
 
+- 2026-12-31: `great_daylight_hours_pct` and `usual_great_pct_2015_2024` for November 2026 were calculated again with a rain limit of 0.5 mm an hour instead of 0.1 mm. Temperatures did not change.
 - 2026-12-19: first version, November 2026.
 
 Contains modified Copernicus Climate Change Service information 2026. Neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains.
