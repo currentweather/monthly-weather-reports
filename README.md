@@ -52,6 +52,6 @@ This dataset is published under [CC BY 4.0](LICENSE). Please credit it as:
 
 > CurrentWeather, Monthly weather reports for big cities, https://currentweather.org/insights
 
-Also published with a DOI on Zenodo, [10.5281/zenodo.25420702](https://doi.org/10.5281/zenodo.25420702), and mirrored on [GitHub](https://github.com/currentweather/monthly-weather-reports), [Kaggle](https://www.kaggle.com/datasets/currentweatherorg/monthly-weather-reports-for-big-cities) and [Hugging Face](https://huggingface.co/datasets/currentweather/monthly-weather-reports).
+Also published with a DOI on Zenodo, [10.5281/zenodo.25420701](https://doi.org/10.5281/zenodo.25420701), and mirrored on [GitHub](https://github.com/currentweather/monthly-weather-reports), [Kaggle](https://www.kaggle.com/datasets/currentweatherorg/monthly-weather-reports-for-big-cities) and [Hugging Face](https://huggingface.co/datasets/currentweather/monthly-weather-reports).
 
 Questions: support@currentweather.org
